@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this paper or architecture, please cite it using the metadata below."
+title: "Bounty-Apex: Finetuned Bug Bounty Harness — Evidence Provenance, Adversarial Falsification, and Cryptographic Authority in AI-Assisted Bug Bounty Research"
+type: report
+authors:
+  - family-names: "Abdelfattah"
+    given-names: "Haithem"
+date-released: 2026-12-09
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/darkzOGx/bounty-apex-research-paper"
+keywords:
+  - bug-bounty
+  - security-research
+  - ai-security
+  - multi-agent-systems
+  - adversarial-falsification
+  - evidence-provenance
